@@ -1,0 +1,8 @@
+{
+  "name": "CSI Vocational & Technical Training Institute",
+  "description": "Modern educational website for a premier vocational and technical training institution in Liberia, offering computer science, driving, and TVET programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

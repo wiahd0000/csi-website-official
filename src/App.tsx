@@ -801,7 +801,7 @@ const AssociateDegree = () => {
 
         <div className="flex items-center gap-4 border-l border-white/10 pl-10">
           <div className="w-12 h-12 bg-slate-800 rounded-full border-2 border-brand-accent overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100&auto=format&fit=crop" className="w-full h-full object-cover" />
+            <img src="https://res.cloudinary.com/dysfuy1yx/image/upload/v1767499147/ces-one_gg7ndq.jpg" className="w-full h-full object-cover" />
           </div>
           <div>
             <div className="font-bold text-sm">Pst. Timothy W. Sackor Jr.</div>
